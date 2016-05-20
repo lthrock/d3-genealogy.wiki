@@ -2,6 +2,11 @@ A background survey of related work and a full list of references.
 
 ## Background Survey
 
+There are a lot of existing projects for visualizing dependencies (e.g. package dependencies within the same package). There are also existing projects for visualizing open source communities, developer interaction, and the evolution of code within a single repository over time. So far, there does not seem to be any projects for visualizing "plagiarism", copy-pasting, or which pieces of code snippets learn from who. 
+
+The nature of our data is such that it contains nodes (code snippets) that directionally relate to each other. In this sense, it is a bit like a directed graph. There are multiple visualizations of directed graphs, but we would like to emphasize the percentage content of copying between code snippets. 
+
+
 ## Code Samples
 * Cluster Dendrogram: http://bl.ocks.org/mbostock/4063570
 * Collapsible Tree: http://mbostock.github.io/d3/talk/20111018/tree.html
